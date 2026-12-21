@@ -1,0 +1,31 @@
+name: "Glossary"
+description: Feedback
+title: "A concise description"
+assignees:
+  - kmckenna-gleif
+body:
+  - type: markdown
+    attributes:
+      value: |
+        2026-12-16_vLEI-EGF_v5.0-Glossary-ToIP-Review_v1.5_draft.pdf
+  - type: dropdown
+    id: document
+    attributes:
+      label: Document
+      options:
+        - "Glossary"
+      default: 0
+  - type: input
+    id: term
+    attributes:
+      label: Term
+      description: Glossary term your comment refers to
+    validations:
+      required: true
+  - type: textarea
+    id: question-comment
+    attributes:
+      label: Question/Comment
+      description: Please suggest a proposed update/edit that would resolve your question or comment.
+    validations:
+      required: true
